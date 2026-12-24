@@ -399,6 +399,30 @@ export default function App() {
           text-align: center;
         }
 
+        .ai-solution {
+          margin-top: 10px;
+          padding: 10px;
+          width: 100%;
+          background: rgba(245, 158, 11, .12);
+          border: 1px solid rgba(245, 158, 11, .5);
+          border-radius: 10px;
+          color: #fde68a;
+          font-size: 13px;
+          font-weight: 700;
+          line-height: 1.6;
+          letter-spacing: .3px;
+          text-transform: none;
+          text-align: left;
+        }
+        .ai-title {
+          color: #fbbf24;
+          font-weight: 900;
+          font-size: 13px;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+          margin-bottom: 4px;
+        }
+
         .detail-panel {
           background: #1c2738;
           border-radius: 16px;
@@ -553,6 +577,12 @@ export default function App() {
                        style={{ color: isBad(m.status) ? "#f87171" : "#4ade80" }}>
                     {showStatus(m.status)}
                   </div>
+                  {isBad(m.status) && (
+                    <div className="ai-solution">
+                      <div className="ai-title">🤖 AI Solution</div>
+                      {m.diagnosis || m.ai_diagnosis || m.solution || "AI is analyzing the fault..."}
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
