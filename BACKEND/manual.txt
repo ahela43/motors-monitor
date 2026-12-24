@@ -1,6 +1,6 @@
 Motor Maintenance Manual
 
-1. High Temperature (above 75 C)
+1. High Temperature (above 75  C)
 Possible causes: poor ventilation, overload, damaged cooling fan, worn bearing.
 Recommended action: reduce the load, check the cooling fan and ventilation openings, and inspect the bearing. Stop the motor if temperature keeps rising.
 
