@@ -1,0 +1,5 @@
+Motor Manual - Model X200
+If temperature exceeds 88C and vibration exceeds 7.5, this indicates bearing failure.
+Immediate action: Stop motor, check lubrication oil level, inspect bearing for wear.
+Do not restart until temperature drops below 60C.
+If temperature is normal but vibration is high, check motor alignment.
