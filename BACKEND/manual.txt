@@ -1,0 +1,13 @@
+Motor Maintenance Manual
+
+1. High Temperature (above 75 C)
+Possible causes: poor ventilation, overload, damaged cooling fan, worn bearing.
+Recommended action: reduce the load, check the cooling fan and ventilation openings, and inspect the bearing. Stop the motor if temperature keeps rising.
+
+2. High Vibration (above 7 mm/s)
+Possible causes: unbalanced rotor, loose mounting bolts, shaft misalignment, worn bearing.
+Recommended action: check mounting bolts, inspect shaft alignment, and check the bearing for wear.
+
+3. High Temperature and High Vibration Together
+Possible cause: bearing failure.
+Recommended action: stop the motor immediately, check lubrication oil level, and inspect the bearing for wear. Do not restart until temperature drops below 60 C.
